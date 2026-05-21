@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hello, I am Flavius Petrasciuc.
 
-<!--
-**FlaviusPetrasciuc/FlaviusPetrasciuc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Technology student at NHL Stenden who loves exploring new programming languages, frameworks, tools and technologies. I am aiming to become a full-stack developer, but I generally have a passion for back-end programming.
 
-Here are some ideas to get you started:
+## My projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Smart Time Registration](https://github.com/oomfrikkie/SmartTimeRegistration): A web application developed to automate the process of time registration.
+- [NHL Stenden Explorer](https://github.com/KyanJeuring/NHLStendenExplorer): A web application which serves as a guide for students, staff, and visitors at NHL Stenden.
+- [Jabberpoint](https://github.com/VictoriaIascevschi/Jabberpoint-New-Version): A Java application which was redesigned and reprogrammed based on Gang of 4 design patterns.
+- [SSM Product Passport and Tracking](https://github.com/KyanJeuring/SSMProductPassportAndTracking): A system which creates a link between a factory simulation and a centralized source of truth.
+- [Deafinity](https://github.com/KyanJeuring/Deafinity/tree/Website): A website created as part of the Maatschappelijke Diensttijd project, build responsively.
+- [Battlebots](https://github.com/elizahorvath/Project-BattleBot-IT1E-): This project contains the source code for an Arduino robot which made use of different sensors, for the purpose of competing in a race track while following a line and avoiding objects.
+- [Sunny Socks](https://github.com/KyanJeuring/IT1G-Website): A website which replicates an online store, allowing users to "order products".

@@ -1,6 +1,6 @@
 ## Hello, I am Flavius Petrasciuc.
 
-I'm an Information Technology student at NHL Stenden who loves exploring new programming languages, frameworks, tools and technologies. I am aiming to become a full-stack developer, but I generally have a passion for back-end programming.
+I'm an Information Technology student at NHL Stenden who loves exploring new programming languages, frameworks, tools and technologies. I am aiming to become a full-stack developer, but I currently like to focus on back-end programming.
 
 ## My projects
 

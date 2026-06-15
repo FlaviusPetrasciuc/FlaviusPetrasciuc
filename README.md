@@ -5,6 +5,7 @@ I'm an Information Technology student at NHL Stenden who loves exploring new pro
 ## My projects
 
 - [Smart Time Registration](https://github.com/oomfrikkie/SmartTimeRegistration): A web application developed to automate the process of time registration.
+- [Study+](https://github.com/FlaviusPetrasciuc/StudyPlus): An android app developed to help students plan out and manage university projects using AI. (In progress)
 - [NHL Stenden Explorer](https://github.com/KyanJeuring/NHLStendenExplorer): A web application which serves as a guide for students, staff, and visitors at NHL Stenden.
 - [Jabberpoint](https://github.com/VictoriaIascevschi/Jabberpoint-New-Version): A Java application which was redesigned and reprogrammed based on Gang of 4 design patterns.
 - [SSM Product Passport and Tracking](https://github.com/KyanJeuring/SSMProductPassportAndTracking): A system which creates a link between a factory simulation and a centralized source of truth.
